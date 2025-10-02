@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Kiyim Do‘koni</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛍️LMX shop</h1>
+    <nav>
+      <a href="index.html" class="home">🏠</a>
+      <a href="cart.html" class="savat">🛒</a>
+
+      <!-- Desktop kategoriya dropdown tugmasi -->
+      <button id="desktopCatBtn" class="desktop-cat-btn">📂Kategory ▼</button>
+
+      <!-- Mobil uchun sidebar ochish tugmasi -->
+      <button id="menuBtn" class="menu-btn">☰</button>
+
+      <!-- Dark/Light mode -->
+      <button id="modeToggle" class="mode-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Desktop uchun category panel -->
+  <section id="desktopCategoryPanel" class="category-panel hidden">
+    <div class="category-grid">
+      <div class="card" onclick="openCategory(1)">
+        <img src="img/erkak_oyoq.jpg" alt="Erkaklar oyoq kiyimi" />
+        <p>👞 Erkaklar oyoq kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(2)">
+        <img src="img/ayol_oyoq.jpg" alt="Ayollar oyoq kiyimi" />
+        <p>👠 Ayollar oyoq kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(3)">
+        <img src="img/erkak_kiyim.jpg" alt="Erkaklar kiyimi" />
+        <p>👔 Erkaklar kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(4)">
+        <img src="img/ayol_kiyim.jpg" alt="Ayollar kiyimi" />
+        <p>👗 Ayollar kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(5)">
+        <img src="img/bola_kiyim.jpg" alt="Yosh bolalar kiyimi" />
+        <p>🧒 Yosh bolalar kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(6)">
+        <img src="img/qiz_kiyim.jpg" alt="Yosh qizlar kiyimi" />
+        <p>👧 Yosh qizlar kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(7)">
+        <img src="img/bola_oyoq.jpg" alt="Yosh bolalar oyoq kiyimi" />
+        <p>👟 Yosh bolalar oyoq kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(8)">
+        <img src="img/qiz_oyoq.jpg" alt="Yosh qizlar oyoq kiyimi" />
+        <p>🥿 Yosh qizlar oyoq kiyimi</p>
+      </div>
+      <div class="card" onclick="openCategory(9)">
+        <img src="img/kosmetika.jpg" alt="Kosmetikalar" />
+        <p>💄 Kosmetikalar</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Asosiy kontent -->
+  <main id="mainContent">
+    <p>Saytga xush kelibsiz! Kategoriyalar tugmasini bosing yoki pastdagi kartalardan tanlang.</p>
+  </main>
+
+  <!-- Mobil sidebar va overlay -->
+  <div id="overlay" class="overlay"></div>
+  <aside id="sidebar" class="sidebar">
+    <h2>Kategoriyalar</h2>
+    <div class="category-list">
+      <div onclick="openCategory(1)">👞 Erkaklar oyoq kiyimi</div>
+      <div onclick="openCategory(2)">👠 Ayollar oyoq kiyimi</div>
+      <div onclick="openCategory(3)">👔 Erkaklar kiyimi</div>
+      <div onclick="openCategory(4)">👗 Ayollar kiyimi</div>
+      <div onclick="openCategory(5)">🧒 Yosh bolalar kiyimi</div>
+      <div onclick="openCategory(6)">👧 Yosh qizlar kiyimi</div>
+      <div onclick="openCategory(7)">👟 Yosh bolalar oyoq kiyimi</div>
+      <div onclick="openCategory(8)">🥿 Yosh qizlar oyoq kiyimi</div>
+      <div onclick="openCategory(9)">💄 Kosmetikalar</div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+  <div id="toast" class="toast"></div>
+
+</body>
+</html>
